@@ -90,8 +90,8 @@ export default function Privacy() {
       <h2 className={h2}>Contact</h2>
       <p className={p}>
         Questions about this policy: Wayne Dahlberg,{" "}
-        <a href="[CONTACT PAGE URL]" className={link}>
-          [CONTACT PAGE URL]
+        <a href="https://readverses.app/contact" className={link}>
+          https://readverses.app/contact
         </a>
       </p>
 

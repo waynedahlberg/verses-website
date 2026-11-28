@@ -9,6 +9,10 @@ export default function Home() {
         <Link href="/privacy" className="text-link underline underline-offset-2">
           Privacy Policy
         </Link>
+        {" · "}
+        <Link href="/contact" className="text-link underline underline-offset-2">
+          Contact
+        </Link>
       </p>
     </main>
   );
