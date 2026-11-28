@@ -124,7 +124,7 @@ describe("recipient privacy", () => {
 
     for (const relative of clientFiles) {
       const source = readFileSync(join(root, relative), "utf8");
-      expect(source).not.toMatch(/waynedahlberg@gmail\.com/i);
+      expect(source).not.toMatch(/@gmail\.com/i);
     }
   });
 });

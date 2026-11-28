@@ -39,7 +39,7 @@ The recipient address is not in the page, the JS bundle, or the API response.
 | Name | Purpose | Production value |
 |---|---|---|
 | `RESEND_API_KEY` | Auth for Resend. Dashboard key is named `verses-contact-form`. | Secret on Vercel |
-| `CONTACT_TO_EMAIL` | Where messages land (your inbox). Never `NEXT_PUBLIC_`. | Secret on Vercel |
+| `CONTACT_TO_EMAIL` | Destination inbox. Never `NEXT_PUBLIC_`. Keep this only in env, never in git. | Secret on Vercel |
 | `CONTACT_FROM_EMAIL` | Sending identity. Must be on `readverses.app`. | `hello@readverses.app` |
 
 Use a **plain** from address in Vercel (`hello@readverses.app`). No quotes. Avoid `Name <email>` in the dashboard — the `<...>` part often gets stripped and Resend returns `Invalid from field`. The app normalizes whatever is there into `Verses <hello@readverses.app>`.
@@ -57,7 +57,6 @@ Use a **plain** from address in Vercel (`hello@readverses.app`). No quotes. Avoi
 
 **Vercel**
 
-- Project: `wayne-dahlbergs-projects/verses-website`
 - Production host: `https://www.readverses.app`
 - Server logs: Vercel → project → Logs. Look for `POST /api/contact`.
   - `Contact form is missing CONTACT_TO_EMAIL or RESEND_API_KEY.` → env not set on that deployment.
