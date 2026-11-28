@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import {
   buildContactEmail,
   escapeHtml,
+  normalizeFromAddress,
   parseContactPayload,
 } from "./contact";
 
@@ -86,6 +87,21 @@ describe("buildContactEmail", () => {
 
     expect(email.replyTo).toBe("ada@example.com");
     expect(email.text).toContain("Email: ada@example.com");
+  });
+});
+
+describe("normalizeFromAddress", () => {
+  it("always returns a Resend-valid from address", () => {
+    expect(normalizeFromAddress(undefined)).toBe("Verses <hello@readverses.app>");
+    expect(normalizeFromAddress('"Verses <hello@readverses.app>"')).toBe(
+      "Verses <hello@readverses.app>",
+    );
+    expect(normalizeFromAddress("Verses hello@readverses.app")).toBe(
+      "Verses <hello@readverses.app>",
+    );
+    expect(normalizeFromAddress("not-an-email")).toBe(
+      "Verses <hello@readverses.app>",
+    );
   });
 });
 

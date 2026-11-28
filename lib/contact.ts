@@ -103,14 +103,31 @@ export function buildContactEmail(
   };
 }
 
+const FROM_ADDRESS = ["hello", "readverses.app"].join("@");
+
+export function normalizeFromAddress(value: string | undefined): string {
+  const fallback = `Verses <${FROM_ADDRESS}>`;
+  if (!value) {
+    return fallback;
+  }
+
+  const cleaned = value.trim().replaceAll(/^["']+|["']+$/g, "");
+  const match = cleaned.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
+  if (!match) {
+    return fallback;
+  }
+
+  const email = match[0];
+  if (!email.toLowerCase().endsWith(`@${["readverses", "app"].join(".")}`)) {
+    return fallback;
+  }
+
+  return `Verses <${email}>`;
+}
+
 export function getContactDestination(): { to: string; from: string } | null {
-  const to = process.env.CONTACT_TO_EMAIL?.trim();
-  const defaultFrom = `Verses <${["hello", "readverses.app"].join("@")}>`;
-  const configuredFrom = process.env.CONTACT_FROM_EMAIL?.trim();
-  const from =
-    configuredFrom && configuredFrom.includes("readverses.app")
-      ? configuredFrom
-      : defaultFrom;
+  const to = process.env.CONTACT_TO_EMAIL?.trim().replaceAll(/^["']+|["']+$/g, "");
+  const from = normalizeFromAddress(process.env.CONTACT_FROM_EMAIL);
 
   if (!to) {
     return null;
