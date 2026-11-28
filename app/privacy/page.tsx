@@ -14,7 +14,7 @@ export default function Privacy() {
       </h1>
       <p className="mb-8 text-quiet">Effective November 28, 2026</p>
 
-      <p className="mb-4 rounded-2xl bg-card px-6 py-5 font-semibold">
+      <p className="mb-4 rounded-2xl bg-primary px-6 py-5 font-semibold text-primary-foreground">
         Verses does not collect, store, or share any personal information about you. It has no
         accounts, no ads, and no tracking. Feedback is optional and anonymous.
       </p>
