@@ -105,8 +105,12 @@ export function buildContactEmail(
 
 export function getContactDestination(): { to: string; from: string } | null {
   const to = process.env.CONTACT_TO_EMAIL?.trim();
+  const defaultFrom = `Verses <${["hello", "readverses.app"].join("@")}>`;
+  const configuredFrom = process.env.CONTACT_FROM_EMAIL?.trim();
   const from =
-    process.env.CONTACT_FROM_EMAIL?.trim() || "Verses <beth.t@example.com>";
+    configuredFrom && configuredFrom.includes("readverses.app")
+      ? configuredFrom
+      : defaultFrom;
 
   if (!to) {
     return null;

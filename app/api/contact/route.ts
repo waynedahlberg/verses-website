@@ -25,8 +25,10 @@ export async function POST(request: Request) {
   }
 
   const destination = getContactDestination();
+  const apiKey = process.env.RESEND_API_KEY?.trim();
 
-  if (!destination) {
+  if (!destination || !apiKey) {
+    console.error("Contact form is missing CONTACT_TO_EMAIL or RESEND_API_KEY.");
     return Response.json(
       { error: "Something went wrong. Please try again." },
       { status: 500 },
@@ -34,9 +36,19 @@ export async function POST(request: Request) {
   }
 
   const email = buildContactEmail(parsed.data, destination);
-  const sent = await sendContactEmail(email);
+  const resend = new Resend(apiKey);
+  const { error } = await resend.emails.send({
+    from: email.from,
+    to: email.to,
+    replyTo: email.replyTo,
+    subject: email.subject,
+    text: email.text,
+    html: email.html,
+    tags: [{ name: "form", value: "verses-contact-form" }],
+  });
 
-  if (!sent) {
+  if (error) {
+    console.error("Resend rejected the contact email:", error);
     return Response.json(
       { error: "Something went wrong. Please try again." },
       { status: 500 },
@@ -44,45 +56,4 @@ export async function POST(request: Request) {
   }
 
   return Response.json({ ok: true });
-}
-
-async function sendContactEmail(email: ReturnType<typeof buildContactEmail>) {
-  const apiKey = process.env.RESEND_API_KEY?.trim();
-
-  if (apiKey) {
-    const resend = new Resend(apiKey);
-    const { error } = await resend.emails.send({
-      from: email.from,
-      to: email.to,
-      replyTo: email.replyTo,
-      subject: email.subject,
-      text: email.text,
-      html: email.html,
-    });
-    return !error;
-  }
-
-  const response = await fetch(
-    `https://formsubmit.co/ajax/${encodeURIComponent(email.to)}`,
-    {
-      method: "POST",
-      headers: {
-        Accept: "application/json",
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        name: email.subject,
-        email: email.replyTo,
-        _subject: email.subject,
-        message: email.text,
-      }),
-    },
-  );
-
-  if (!response.ok) {
-    return false;
-  }
-
-  const result = (await response.json()) as { success?: string | boolean };
-  return Boolean(result.success);
 }
