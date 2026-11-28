@@ -94,6 +94,12 @@ export default function Privacy() {
           https://readverses.app/contact
         </a>
       </p>
+      <p className={p}>
+        Your message is sent to the developer by email through Resend. If you add an email address,
+        it is used only to reply to you. Nothing is shared or used for anything else. Email is not
+        end-to-end encrypted, so please leave out anything sensitive. Without an email address, the
+        developer can&apos;t reply.
+      </p>
 
       <hr className="mt-10 mb-6 border-rule" />
       <p className="text-[0.95rem] text-quiet">

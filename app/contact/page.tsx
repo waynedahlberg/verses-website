@@ -21,6 +21,7 @@ export default function ContactPage() {
         submittingLabel="Sending…"
         successHeading="Thanks, we've got it."
         successText="If you included an email, we will reply as soon as we can."
+        privacyNote="Sent by email. Any address you add is used only to reply, and never shared."
       />
     </main>
   );

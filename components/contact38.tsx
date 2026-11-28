@@ -22,6 +22,7 @@ interface Contact38Props {
   submittingLabel: string;
   successHeading: string;
   successText: string;
+  privacyNote: string;
   className?: string;
 }
 
@@ -39,6 +40,7 @@ const defaultProps: Contact38Props = {
   successHeading: "Thanks, we've got it.",
   successText:
     "Someone from the partnerships team will email you within two working days to set up a call.",
+  privacyNote: "",
 };
 
 const Contact38 = (props: Props) => {
@@ -53,6 +55,7 @@ const Contact38 = (props: Props) => {
     submittingLabel,
     successHeading,
     successText,
+    privacyNote,
     className,
   } = {
     ...defaultProps,
@@ -174,7 +177,7 @@ const Contact38 = (props: Props) => {
                   <Label htmlFor="contact38-email">
                     Email{" "}
                     <span className="font-normal text-muted-foreground">
-                      (recommended)
+                      (optional)
                     </span>
                   </Label>
                   <Input
@@ -195,6 +198,11 @@ const Contact38 = (props: Props) => {
                     disabled={submitting}
                   />
                 </div>
+                {privacyNote ? (
+                  <p className="text-xs leading-snug text-muted-foreground">
+                    {privacyNote}
+                  </p>
+                ) : null}
                 {error ? (
                   <p className="text-sm text-destructive" role="alert">
                     {error}
