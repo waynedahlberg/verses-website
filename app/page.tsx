@@ -39,7 +39,6 @@ export default function Home() {
           <Link href="/contact" className={link}>
             Contact
           </Link>
-          {" · "}
         </p>
       </div>
     </main>
