@@ -31,6 +31,7 @@ export default function Home() {
           >
             Join TestFlight
           </a>
+          {" · "}
           <Link href="/privacy" className={link}>
             Privacy Policy
           </Link>
