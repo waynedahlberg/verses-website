@@ -45,16 +45,16 @@ export default function Home() {
         secondaryAction={{ label: "Contact", href: "/contact" }}
       />
       <Cta68
-        heading="Join the Test Flight"
+        heading="Join the TestFlight"
         description="Help test Verses on your device."
-        primaryLabel="Join the Test Flight"
+        primaryLabel="Join the TestFlight"
         primaryHref="https://testflight.apple.com/join/tMuhWBDZ"
         screenSrc="https://res.cloudinary.com/dewmpixcd/image/upload/v1796022503/verses-website/homescreen_opt_yvfwu0.webp"
         backgroundSrc="https://res.cloudinary.com/dewmpixcd/image/upload/v1796022945/verses-website/blueprint_ri8opz.webp"
         qr={{
           src: "/images/qr/9dlIUnL-qrcode.svg",
           alt: "QR code",
-          caption: "Scan code & join the Test Flight.",
+          caption: "Scan code & join the TestFlight.",
         }}
       />
     </main>

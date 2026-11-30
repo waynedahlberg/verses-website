@@ -119,14 +119,15 @@ const Cta68 = (props: Props) => {
               </Button>
             </div>
             {qr ? (
-              <div className="flex flex-col items-start gap-3">
-                <div className="rounded-lg border border-white/20 bg-white p-3">
+              <div className="flex w-full flex-col items-start gap-3">
+                <div className="w-full rounded-lg border border-white/20 bg-white p-3 sm:w-auto">
                   <Image
                     src={qr.src}
                     alt={qr.alt}
                     width={160}
                     height={160}
-                    className="size-36 sm:size-40"
+                    sizes="(min-width: 640px) 160px, 100vw"
+                    className="aspect-square h-auto w-full sm:size-40"
                   />
                 </div>
                 {qr.caption ? (
