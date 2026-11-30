@@ -3,11 +3,11 @@ import Image from "next/image";
 import { cn } from "cn";
 
 import { Button } from "@/components/ui/button";
+import { VersesLockup } from "@/components/verses-lockup";
 
 type FooterLink = { text: string; url: string; external?: boolean };
 
 interface Footer25Props {
-  heading?: string;
   personalMessage?: string;
   ctaText?: string;
   ctaHref?: string;
@@ -21,7 +21,6 @@ interface Footer25Props {
 const defaultProps: Required<
   Omit<Footer25Props, "className">
 > = {
-  heading: "Verses",
   personalMessage:
     "A scripture reader. Favorites, progress, and bookmarks stay on your device.",
   ctaText: "Join TestFlight",
@@ -84,7 +83,6 @@ const FooterLinkItem = ({
 
 const Footer25 = (props: Footer25Props) => {
   const {
-    heading,
     personalMessage,
     ctaText,
     ctaHref,
@@ -102,14 +100,7 @@ const Footer25 = (props: Footer25Props) => {
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-12">
             <div className="lg:col-span-1">
               <Link href="/" aria-label="Verses" className="mb-4 inline-flex items-center">
-                <Image
-                  src="/images/verses-logo.png"
-                  alt={heading}
-                  width={420}
-                  height={128}
-                  className="h-8 w-[105px] object-contain object-left"
-                  style={{ width: "auto", height: "2rem" }}
-                />
+                <VersesLockup />
               </Link>
               <p className="mb-6 text-sm leading-relaxed text-quiet">
                 {personalMessage}

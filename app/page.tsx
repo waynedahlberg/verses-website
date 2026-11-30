@@ -1,14 +1,12 @@
 import { AudioPlayer8 } from "@/components/audio-player8";
 import { Cta68 } from "@/components/cta68";
-import { Hero49 } from "@/components/hero49";
 import { Hero569 } from "@/components/hero569";
+import { Hero707 } from "@/components/hero707";
 import cueJson from "@/docs/3-nephi-11-11/audio-preview-3-nephi-11-11.json";
 import { excerptFromWords, parseScriptureAudioCue } from "@/lib/scripture-audio";
 
 const nephiSample = parseScriptureAudioCue(cueJson);
 
-const bookPhoto =
-  "https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&w=1200&q=80";
 const shelfPhoto =
   "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=80";
 
@@ -16,17 +14,19 @@ export default function Home() {
   return (
     <main>
       <div id="verses" className="scroll-mt-24">
-      <Hero49
+      <Hero707
         heading={
           <>
-            Read the Scriptures
+            Read the
             <br />
-            Every Day.
+            Scriptures
+            <br />
+            every day.
           </>
         }
         description="A scripture reader. Favorites, progress, and bookmarks stay on your device."
-        buttons={{ primary: { text: "Contact", url: "/contact" } }}
-        image={{ src: bookPhoto, alt: "An open book on a wooden table" }}
+        primaryLabel="Join the TestFlight"
+        primaryHref="https://testflight.apple.com/join/tMuhWBDZ"
       />
       </div>
       <div id="text" className="scroll-mt-24">

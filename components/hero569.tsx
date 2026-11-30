@@ -59,7 +59,7 @@ const Hero569 = (props: Props) => {
   return (
     <section
       className={cn(
-        "overflow-hidden bg-lime-300 py-16 text-zinc-950 md:py-24",
+        "overflow-hidden bg-[#DB9000] py-16 text-zinc-950 md:py-24",
         className,
       )}
     >

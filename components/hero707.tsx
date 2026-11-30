@@ -1,6 +1,7 @@
 "use client";
 
-import { Download, Search, ShoppingBag } from "lucide-react";
+import type { ReactNode } from "react";
+import { Search, ShoppingBag } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useEffect, useState } from "react";
 import { cn } from "cn";
@@ -15,12 +16,12 @@ interface AppProduct {
 }
 
 interface Hero707Props {
-  heading: string;
+  heading: ReactNode;
   description: string;
   primaryLabel: string;
   primaryHref: string;
-  secondaryLabel: string;
-  secondaryHref: string;
+  secondaryLabel?: string;
+  secondaryHref?: string;
   storeName: string;
   products: AppProduct[];
   className?: string;
@@ -34,8 +35,6 @@ const defaultProps: Hero707Props = {
     "New pairs land in the app every Thursday at 8am, a day before the store. Save your size once and check out with a single tap.",
   primaryLabel: "Get the app",
   primaryHref: "#",
-  secondaryLabel: "See this week's drop",
-  secondaryHref: "#",
   storeName: "Pell Street",
   products: [
     {
@@ -98,17 +97,18 @@ const Hero707 = (props: Props) => {
   const buttons = (
     <div className="flex flex-wrap justify-center gap-3 lg:justify-end">
       <Button size="lg" render={<a href={primaryHref} />} nativeButton={false}>
-        <Download />
         {primaryLabel}
       </Button>
-      <Button
-        size="lg"
-        variant="outline"
-        render={<a href={secondaryHref} />}
-        nativeButton={false}
-      >
-        {secondaryLabel}
-      </Button>
+      {secondaryLabel && secondaryHref ? (
+        <Button
+          size="lg"
+          variant="outline"
+          render={<a href={secondaryHref} />}
+          nativeButton={false}
+        >
+          {secondaryLabel}
+        </Button>
+      ) : null}
     </div>
   );
 
@@ -120,7 +120,7 @@ const Hero707 = (props: Props) => {
             initial={reduce ? false : { opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease }}
-            className="max-w-5xl text-6xl leading-[0.9] font-semibold tracking-tighter text-balance text-foreground md:text-8xl lg:text-[8.5rem]"
+            className="max-w-5xl text-5xl leading-[0.9] font-semibold tracking-tighter text-foreground md:text-7xl lg:text-8xl"
           >
             {heading}
           </motion.h1>
