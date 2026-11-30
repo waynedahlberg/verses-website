@@ -27,8 +27,6 @@ const NAV_ITEMS: NavItem[] = [
   { name: "Audio", link: "/#audio" },
   { name: "TestFlight", link: "/#testflight" },
   { name: "Blog", link: "/blog" },
-  { name: "Privacy", link: "/privacy" },
-  { name: "Contact", link: "/contact" },
 ];
 
 const JOIN = { name: "Join the TestFlight", link: "/#testflight" };

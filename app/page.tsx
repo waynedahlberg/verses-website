@@ -2,6 +2,10 @@ import { AudioPlayer8 } from "@/components/audio-player8";
 import { Cta68 } from "@/components/cta68";
 import { Hero49 } from "@/components/hero49";
 import { Hero569 } from "@/components/hero569";
+import cueJson from "@/docs/3-nephi-11-11/audio-preview-3-nephi-11-11.json";
+import { excerptFromWords, parseScriptureAudioCue } from "@/lib/scripture-audio";
+
+const nephiSample = parseScriptureAudioCue(cueJson);
 
 const bookPhoto =
   "https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&w=1200&q=80";
@@ -41,19 +45,20 @@ export default function Home() {
       </div>
       <div id="audio" className="scroll-mt-24">
       <AudioPlayer8
-        title="Psalm 23"
-        author="King James Version"
-        blurb="Scripture Audio is a download. The text is already in the app. This sample is the psalm."
-        details={["Psalm 23", "King James Version", "A sample"]}
+        title="3 Nephi 11:11"
+        author="The Book of Mormon"
+        blurb="Scripture Audio is a download. The text is already in the app. This sample is the verse."
+        details={["3 Nephi 11:11", "The Book of Mormon", "A sample"]}
         cover={{ background: "#8a5a00", foreground: "#fff8ec", accent: "#e8c27a" }}
-        sampleLabel="Psalm 23"
-        excerpt="The LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: he leadeth me beside the still waters. He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake. Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me. Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over. Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."
+        coverSrc="/images/volume-cover-bom-dark.png"
+        sampleLabel="3 Nephi 11:11"
+        excerpt={excerptFromWords(nephiSample.words)}
+        audioSrc="/audio/audio-preview-3-nephi-11-11.m4a"
+        wordTimings={nephiSample.words}
         narrator={{
           name: "Scripture Audio",
           bio: "Downloaded when you ask. Verses does not keep the request.",
         }}
-        primaryAction={{ label: "Privacy", href: "/privacy" }}
-        secondaryAction={{ label: "Contact", href: "/contact" }}
       />
       </div>
       <div id="testflight" className="scroll-mt-24">
