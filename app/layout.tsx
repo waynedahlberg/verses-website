@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
 
 export const metadata: Metadata = {
-  title: { default: "Verses", template: "%s · Verses" },
+  title: { default: "Verses | Daily Scripture Reading", template: "%s · Verses | Daily Scripture Reading" },
   description: "A scripture reader.",
 };
 
