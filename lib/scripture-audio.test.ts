@@ -10,7 +10,7 @@ import {
 const cue = parseScriptureAudioCue(
   JSON.parse(
     readFileSync(
-      join(process.cwd(), "docs/3-nephi-11-11/audio-preview-3-nephi-11-11.json"),
+      join(process.cwd(), "lib/audio-cues/audio-preview-3-nephi-11-11.json"),
       "utf8",
     ),
   ),

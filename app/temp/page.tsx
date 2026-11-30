@@ -2,7 +2,7 @@ import { AudioPlayer8 } from "@/components/audio-player8";
 import { Cta68 } from "@/components/cta68";
 import { Hero569 } from "@/components/hero569";
 import { Hero707 } from "@/components/hero707";
-import cueJson from "@/docs/3-nephi-11-11/audio-preview-3-nephi-11-11.json";
+import cueJson from "@/lib/audio-cues/audio-preview-3-nephi-11-11.json";
 import { excerptFromWords, parseScriptureAudioCue } from "@/lib/scripture-audio";
 
 const nephiSample = parseScriptureAudioCue(cueJson);

@@ -1,0 +1,296 @@
+{
+ "reference": "3 Nephi 11:11",
+ "duration": 17.2,
+ "words": [
+  {
+   "word": "And",
+   "start": 0.091,
+   "end": 0.151
+  },
+  {
+   "word": "behold,",
+   "start": 0.191,
+   "end": 0.592
+  },
+  {
+   "word": "I",
+   "start": 1.152,
+   "end": 1.212
+  },
+  {
+   "word": "am",
+   "start": 1.373,
+   "end": 1.473
+  },
+  {
+   "word": "the",
+   "start": 1.813,
+   "end": 1.913
+  },
+  {
+   "word": "light",
+   "start": 1.973,
+   "end": 2.214
+  },
+  {
+   "word": "and",
+   "start": 2.394,
+   "end": 2.494
+  },
+  {
+   "word": "the",
+   "start": 2.534,
+   "end": 2.594
+  },
+  {
+   "word": "life",
+   "start": 2.634,
+   "end": 2.874
+  },
+  {
+   "word": "of",
+   "start": 2.995,
+   "end": 3.075
+  },
+  {
+   "word": "the",
+   "start": 3.115,
+   "end": 3.195
+  },
+  {
+   "word": "world,",
+   "start": 3.255,
+   "end": 3.535
+  },
+  {
+   "word": "and",
+   "start": 4.236,
+   "end": 4.316
+  },
+  {
+   "word": "I",
+   "start": 4.396,
+   "end": 4.436
+  },
+  {
+   "word": "have",
+   "start": 4.496,
+   "end": 4.637
+  },
+  {
+   "word": "drunk",
+   "start": 4.697,
+   "end": 4.997
+  },
+  {
+   "word": "out",
+   "start": 5.297,
+   "end": 5.398
+  },
+  {
+   "word": "of",
+   "start": 5.438,
+   "end": 5.478
+  },
+  {
+   "word": "that",
+   "start": 5.538,
+   "end": 5.698
+  },
+  {
+   "word": "bitter",
+   "start": 5.758,
+   "end": 5.958
+  },
+  {
+   "word": "cup",
+   "start": 5.998,
+   "end": 6.239
+  },
+  {
+   "word": "which",
+   "start": 6.739,
+   "end": 6.899
+  },
+  {
+   "word": "the",
+   "start": 6.96,
+   "end": 7.04
+  },
+  {
+   "word": "Father",
+   "start": 7.1,
+   "end": 7.42
+  },
+  {
+   "word": "hath",
+   "start": 7.46,
+   "end": 7.6
+  },
+  {
+   "word": "given",
+   "start": 7.64,
+   "end": 7.881
+  },
+  {
+   "word": "me,",
+   "start": 7.921,
+   "end": 8.041
+  },
+  {
+   "word": "and",
+   "start": 8.682,
+   "end": 8.762
+  },
+  {
+   "word": "have",
+   "start": 8.802,
+   "end": 8.922
+  },
+  {
+   "word": "glorified",
+   "start": 8.962,
+   "end": 9.503
+  },
+  {
+   "word": "the",
+   "start": 9.543,
+   "end": 9.623
+  },
+  {
+   "word": "Father",
+   "start": 9.663,
+   "end": 10.043
+  },
+  {
+   "word": "in",
+   "start": 10.524,
+   "end": 10.604
+  },
+  {
+   "word": "taking",
+   "start": 10.644,
+   "end": 10.964
+  },
+  {
+   "word": "upon",
+   "start": 11.025,
+   "end": 11.285
+  },
+  {
+   "word": "me",
+   "start": 11.325,
+   "end": 11.425
+  },
+  {
+   "word": "the",
+   "start": 11.465,
+   "end": 11.565
+  },
+  {
+   "word": "sins",
+   "start": 11.605,
+   "end": 11.846
+  },
+  {
+   "word": "of",
+   "start": 11.886,
+   "end": 11.946
+  },
+  {
+   "word": "the",
+   "start": 11.986,
+   "end": 12.086
+  },
+  {
+   "word": "world,",
+   "start": 12.126,
+   "end": 12.406
+  },
+  {
+   "word": "in",
+   "start": 13.047,
+   "end": 13.127
+  },
+  {
+   "word": "the",
+   "start": 13.167,
+   "end": 13.227
+  },
+  {
+   "word": "which",
+   "start": 13.267,
+   "end": 13.508
+  },
+  {
+   "word": "I",
+   "start": 13.688,
+   "end": 13.748
+  },
+  {
+   "word": "have",
+   "start": 13.788,
+   "end": 13.928
+  },
+  {
+   "word": "suffered",
+   "start": 13.988,
+   "end": 14.329
+  },
+  {
+   "word": "the",
+   "start": 14.349,
+   "end": 14.429
+  },
+  {
+   "word": "will",
+   "start": 14.469,
+   "end": 14.689
+  },
+  {
+   "word": "of",
+   "start": 14.749,
+   "end": 14.829
+  },
+  {
+   "word": "the",
+   "start": 14.849,
+   "end": 14.949
+  },
+  {
+   "word": "Father",
+   "start": 14.969,
+   "end": 15.33
+  },
+  {
+   "word": "in",
+   "start": 15.83,
+   "end": 15.911
+  },
+  {
+   "word": "all",
+   "start": 15.991,
+   "end": 16.111
+  },
+  {
+   "word": "things",
+   "start": 16.171,
+   "end": 16.451
+  },
+  {
+   "word": "from",
+   "start": 16.491,
+   "end": 16.631
+  },
+  {
+   "word": "the",
+   "start": 16.651,
+   "end": 16.732
+  },
+  {
+   "word": "beginning.",
+   "start": 16.772,
+   "end": 17.092
+  }
+ ]
+}
