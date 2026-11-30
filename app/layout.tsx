@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "allo-font";
 import "./globals.css";
 import { cn } from "@/lib/utils";
-import { Footer25 } from "@/components/footer25";
-import { Navbar17 } from "@/components/navbar17";
+// import { Footer25 } from "@/components/footer25";
+// import { Navbar17 } from "@/components/navbar17";
 import { ThemeProvider } from "@/components/theme-provider";
 
 export const metadata: Metadata = {
@@ -16,9 +16,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={cn("h-full antialiased", "font-sans")} suppressHydrationWarning>
       <body className="flex min-h-full flex-col bg-background text-foreground text-[17px] leading-[1.55]">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-          <Navbar17 />
+          {/* <Navbar17 /> */}
           {children}
-          <Footer25 />
+          {/* <Footer25 /> */}
         </ThemeProvider>
       </body>
     </html>
