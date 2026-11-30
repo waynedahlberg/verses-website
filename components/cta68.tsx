@@ -107,10 +107,10 @@ const Cta68 = (props: Props) => {
               {heading}
             </h2>
             <p className="text-lg text-white/85">{description}</p>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex w-full flex-wrap gap-3">
               <Button
                 size="lg"
-                className="bg-white text-blue-700 hover:bg-white/90"
+                className="w-full bg-white text-blue-700 hover:bg-white/90 sm:w-auto"
                 render={<Link href={primaryHref} />}
                 nativeButton={false}
               >

@@ -11,12 +11,15 @@ const shelfPhoto =
 export default function Home() {
   return (
     <main>
+      <div id="verses" className="scroll-mt-24">
       <Hero49
         heading="Verses"
         description="A scripture reader. Favorites, progress, and bookmarks stay on your device."
         buttons={{ primary: { text: "Contact", url: "/contact" } }}
         image={{ src: bookPhoto, alt: "An open book on a wooden table" }}
       />
+      </div>
+      <div id="text" className="scroll-mt-24">
       <Hero569
         headingLines={["The text", "is already", "in the app.", "Audio is a choice."]}
         description="Verses uses the internet only when you download Scripture Audio or send feedback. Nothing else leaves your device."
@@ -29,6 +32,8 @@ export default function Home() {
         badgeYears="V"
         badgeRing="Verses · a scripture reader · "
       />
+      </div>
+      <div id="audio" className="scroll-mt-24">
       <AudioPlayer8
         title="Psalm 23"
         author="King James Version"
@@ -44,6 +49,8 @@ export default function Home() {
         primaryAction={{ label: "Privacy", href: "/privacy" }}
         secondaryAction={{ label: "Contact", href: "/contact" }}
       />
+      </div>
+      <div id="testflight" className="scroll-mt-24">
       <Cta68
         heading="Join the TestFlight"
         description="Help test Verses on your device."
@@ -57,6 +64,7 @@ export default function Home() {
           caption: "Scan code & join the TestFlight.",
         }}
       />
+      </div>
     </main>
   );
 }
