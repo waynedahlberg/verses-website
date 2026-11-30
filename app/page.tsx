@@ -45,18 +45,16 @@ export default function Home() {
         secondaryAction={{ label: "Contact", href: "/contact" }}
       />
       <Cta68
-        heading="On your phone"
-        description="Scan the code. Favorites, progress, and bookmarks stay on the device."
-        primaryLabel="Privacy"
-        primaryHref="/privacy"
-        secondaryLabel="Contact"
-        secondaryHref="/contact"
-        videoSrc="https://res.cloudinary.com/dewmpixcd/video/upload/v1796021029/verses-website/verses-hero-vbv-dark_kzyyfk.mp4"
-        videoPoster="https://res.cloudinary.com/dewmpixcd/video/upload/so_0,f_jpg,q_auto/v1796021029/verses-website/verses-hero-vbv-dark_kzyyfk.jpg"
+        heading="Join the Test Flight"
+        description="Help test Verses on your device."
+        primaryLabel="Join the Test Flight"
+        primaryHref="https://testflight.apple.com/join/9dlIUnL"
+        screenSrc="https://res.cloudinary.com/dewmpixcd/image/upload/v1796022503/verses-website/homescreen_opt_yvfwu0.webp"
+        backgroundSrc="https://res.cloudinary.com/dewmpixcd/image/upload/v1796022945/verses-website/blueprint_ri8opz.webp"
         qr={{
           src: "/images/qr/9dlIUnL-qrcode.svg",
           alt: "QR code",
-          caption: "Scan this code with your phone.",
+          caption: "Scan code & join the Test Flight.",
         }}
       />
     </main>
