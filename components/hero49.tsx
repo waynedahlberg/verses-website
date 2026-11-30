@@ -1,10 +1,11 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { cn } from "cn";
 
 import { Button } from "@/components/ui/button";
 interface Hero49Props {
   badge?: string;
-  heading: string;
+  heading: ReactNode;
   description: string;
   buttons?: {
     primary?: { text: string; url: string };

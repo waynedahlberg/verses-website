@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import React, { useEffect, useRef, useState } from "react";
@@ -22,8 +23,7 @@ import {
 type NavItem = { name: string; link: string };
 
 const NAV_ITEMS: NavItem[] = [
-  { name: "Verses", link: "/#verses" },
-  { name: "The text", link: "/#text" },
+  { name: "Standard Works", link: "/#text" },
   { name: "Audio", link: "/#audio" },
   { name: "TestFlight", link: "/#testflight" },
   { name: "Blog", link: "/blog" },
@@ -36,7 +36,6 @@ const JOIN = { name: "Join the TestFlight", link: "/#testflight" };
 const isCurrent = (item: NavItem, pathname: string, hash: string) => {
   if (item.link.startsWith("/#")) {
     if (pathname !== "/") return false;
-    if (item.link === "/#verses") return hash === "" || hash === "#verses";
     return hash === item.link.slice(1);
   }
   return pathname === item.link || pathname.startsWith(`${item.link}/`);
@@ -96,8 +95,16 @@ const Navbar17 = ({ className }: Navbar17Props) => {
       )}
     >
       <nav className="container mx-auto flex items-center justify-between gap-4 px-6">
-        <Link href="/" className="text-lg font-semibold tracking-tight">
-          Verses
+        <Link href="/" aria-label="Verses" className="flex shrink-0 items-center">
+          <Image
+            src="/images/verses-logo.png"
+            alt="Verses"
+            width={420}
+            height={128}
+            className="h-8 w-[105px] object-contain object-left"
+            style={{ width: "auto", height: "2rem" }}
+            priority
+          />
         </Link>
 
         <NavigationMenu className="hidden lg:block">

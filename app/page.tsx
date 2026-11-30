@@ -13,7 +13,13 @@ export default function Home() {
     <main>
       <div id="verses" className="scroll-mt-24">
       <Hero49
-        heading="Verses"
+        heading={
+          <>
+            Read the Scriptures
+            <br />
+            Every Day.
+          </>
+        }
         description="A scripture reader. Favorites, progress, and bookmarks stay on your device."
         buttons={{ primary: { text: "Contact", url: "/contact" } }}
         image={{ src: bookPhoto, alt: "An open book on a wooden table" }}

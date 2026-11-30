@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { cn } from "cn";
 
 import { Button } from "@/components/ui/button";
@@ -23,15 +24,14 @@ const defaultProps: Required<
   heading: "Verses",
   personalMessage:
     "A scripture reader. Favorites, progress, and bookmarks stay on your device.",
-  ctaText: "Contact",
-  ctaHref: "/contact",
+  ctaText: "Join TestFlight",
+  ctaHref: "https://testflight.apple.com/join/tMuhWBDZ",
   email: "hello@readverses.app",
   menuItems: [
     {
       title: "Site",
       links: [
-        { text: "Verses", url: "/#verses" },
-        { text: "The text", url: "/#text" },
+        { text: "Standard Works", url: "/#text" },
         { text: "Audio", url: "/#audio" },
         { text: "TestFlight", url: "/#testflight" },
         { text: "Blog", url: "/blog" },
@@ -42,7 +42,7 @@ const defaultProps: Required<
       links: [
         {
           text: "X (Twitter)",
-          url: "https://x.com/waynedahlberg",
+          url: "https://x.com/readverses",
           external: true,
         },
       ],
@@ -101,14 +101,27 @@ const Footer25 = (props: Footer25Props) => {
         <div className="mx-auto max-w-7xl rounded-lg bg-background p-8 md:p-12">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-12">
             <div className="lg:col-span-1">
-              <h3 className="mb-4 text-2xl font-medium tracking-tight">
-                {heading}
-              </h3>
+              <Link href="/" aria-label="Verses" className="mb-4 inline-flex items-center">
+                <Image
+                  src="/images/verses-logo.png"
+                  alt={heading}
+                  width={420}
+                  height={128}
+                  className="h-8 w-[105px] object-contain object-left"
+                  style={{ width: "auto", height: "2rem" }}
+                />
+              </Link>
               <p className="mb-6 text-sm leading-relaxed text-quiet">
                 {personalMessage}
               </p>
               <Button
-                render={<Link href={ctaHref} />}
+                render={
+                  <Link
+                    href={ctaHref}
+                    target="_blank"
+                    rel="noreferrer"
+                  />
+                }
                 nativeButton={false}
               >
                 {ctaText}
