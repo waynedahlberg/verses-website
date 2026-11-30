@@ -48,7 +48,7 @@ export default function Home() {
         heading="Join the Test Flight"
         description="Help test Verses on your device."
         primaryLabel="Join the Test Flight"
-        primaryHref="https://testflight.apple.com/join/9dlIUnL"
+        primaryHref="https://testflight.apple.com/join/tMuhWBDZ"
         screenSrc="https://res.cloudinary.com/dewmpixcd/image/upload/v1796022503/verses-website/homescreen_opt_yvfwu0.webp"
         backgroundSrc="https://res.cloudinary.com/dewmpixcd/image/upload/v1796022945/verses-website/blueprint_ri8opz.webp"
         qr={{
