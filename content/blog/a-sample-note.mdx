@@ -1,0 +1,58 @@
+---
+title: A sample note
+description: A short post that shows how images, lists, quotes, code, and custom components render.
+date: 2026-11-29
+cover:
+  background: "#8a5a00"
+  foreground: "#fff8ec"
+---
+
+import { Figure } from "@/components/blog/figure"
+
+This file is a working example. Replace it when the first real post is ready, or add another `.mdx` file beside it in `content/blog`.
+
+## Writing
+
+A post is Markdown, plus JSX when a post needs something Markdown cannot express.
+
+- A point with **bold** and *italic*
+- A [link to the privacy policy](/privacy)
+- Inline code, like `content/blog`
+
+1. Name the file in lowercase with hyphens.
+2. Set the title, description, date, and cover colors at the top.
+3. Write underneath.
+
+> Read slowly. The page is a narrow column on purpose.
+
+### A picture
+
+Images are remote URLs. A plain Markdown image needs no component:
+
+![An open book on a wooden table](https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&w=1400&q=80)
+
+<Figure
+  src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1400&q=80"
+  alt="Books standing in a row on a shelf"
+  caption="Figure is imported at the top of this file. Use it when an image needs a caption."
+/>
+
+### A snippet
+
+```ts
+type Cover = {
+  background: string
+  foreground: string
+}
+```
+
+| Field | Where it shows |
+| --- | --- |
+| Title | The card, and the top of the post |
+| Description | Under the card, and under the title |
+| Date | On the card, beside the read time |
+| Cover | The color block on the list |
+
+<Note>
+Note is available in every post without an import. It is registered in `mdx-components.tsx`. Add `draft: true` to the frontmatter to hide a post outside of local development.
+</Note>

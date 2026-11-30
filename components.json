@@ -27,6 +27,13 @@
       "headers": {
         "Authorization": "Bearer ${SHADCNBLOCKS_API_KEY}"
       }
-    }
+    },
+    "@tailark": {
+      "url": "https://tailark.com/r/radix/{name}.json",
+      "headers": {
+        "x-api-key": "${TAILARK_API_KEY}"
+      }
+    },
+    "@tailark-oss": "https://oss.tailark.com/r/radix/{name}.json"
   }
 }
