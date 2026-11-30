@@ -9,8 +9,6 @@ export default function ContactPage() {
       <Contact38
         heading="Contact"
         description="Questions about Verses, privacy, or the scripture reader? Send a message and we will get back to you."
-        image="https://res.cloudinary.com/dewmpixcd/image/upload/v1796029432/verses-website/books-contact_opt_tm6go2.webp"
-        imageCaption="Verses is a scripture reader."
         typeLegend="What is this about?"
         partnerTypes={[
           "Report an Issue",

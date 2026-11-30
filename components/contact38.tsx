@@ -1,6 +1,7 @@
 "use client";
 
 import { Check } from "lucide-react";
+import Image from "next/image";
 import { type FormEvent, useState } from "react";
 import { cn } from "cn";
 
@@ -14,8 +15,6 @@ type Props = Partial<Contact38Props>;
 interface Contact38Props {
   heading: string;
   description: string;
-  image: string;
-  imageCaption: string;
   typeLegend: string;
   partnerTypes: string[];
   submitLabel: string;
@@ -30,9 +29,6 @@ const defaultProps: Contact38Props = {
   heading: "Partner with us",
   description:
     "Agencies, resellers and technology partners. Tell us a little about your team and we'll set up a first conversation.",
-  image:
-    "https://cdn.shadcnblocks.com/shadcnblocks/image-set/modern/about-company/6.jpg",
-  imageCaption: "Our partnerships team.",
   typeLegend: "Type of partnership",
   partnerTypes: ["Agency", "Reseller", "Technology", "Referral"],
   submitLabel: "Send to partnerships",
@@ -47,8 +43,6 @@ const Contact38 = (props: Props) => {
   const {
     heading,
     description,
-    image,
-    imageCaption,
     typeLegend,
     partnerTypes,
     submitLabel,
@@ -103,22 +97,17 @@ const Contact38 = (props: Props) => {
   return (
     <section className={cn("py-24 md:py-32", className)}>
       <div className="container mx-auto">
-        <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
-          <figure className="order-2 lg:order-1">
-            <div className="overflow-hidden rounded-2xl bg-muted">
-              <img
-                src={image}
-                alt=""
-                className="aspect-[4/3] w-full object-cover lg:aspect-[4/5]"
-              />
-            </div>
-            <figcaption className="mt-3 text-sm text-muted-foreground">
-              {imageCaption}
-            </figcaption>
-          </figure>
-
-          <div className="order-1 flex flex-col justify-center lg:order-2">
-            <h2 className="text-4xl font-semibold tracking-tight md:text-5xl">
+        <div className="mx-auto max-w-xl">
+          <div className="flex flex-col">
+            <Image
+              src="/images/app-icon-256.png"
+              alt=""
+              width={256}
+              height={256}
+              className="size-20"
+              priority
+            />
+            <h2 className="mt-6 text-4xl font-semibold tracking-tight md:text-5xl">
               {heading}
             </h2>
             <p className="mt-4 max-w-md text-base text-pretty text-muted-foreground md:text-lg">
