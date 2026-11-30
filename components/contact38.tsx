@@ -2,6 +2,7 @@
 
 import { Check } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { type FormEvent, useState } from "react";
 import { cn } from "cn";
 
@@ -99,12 +100,18 @@ const Contact38 = (props: Props) => {
       <div className="container mx-auto">
         <div className="mx-auto max-w-xl">
           <div className="flex flex-col">
+            <Link
+              href="/"
+              className="w-fit text-link underline underline-offset-2"
+            >
+              Back
+            </Link>
             <Image
               src="/images/app-icon-256.png"
               alt=""
               width={256}
               height={256}
-              className="size-20"
+              className="mt-8 size-20"
               priority
             />
             <h2 className="mt-6 text-4xl font-semibold tracking-tight md:text-5xl">

@@ -7,8 +7,8 @@ export default function ContactPage() {
   return (
     <main>
       <Contact38
-        heading="Contact"
-        description="Questions about Verses, privacy, or the scripture reader? Send a message and we will get back to you."
+        heading="Get in touch"
+        description="Report an issue, request a feature, or give feedback."
         typeLegend="What is this about?"
         partnerTypes={[
           "Report an Issue",
@@ -18,8 +18,8 @@ export default function ContactPage() {
         submitLabel="Send message"
         submittingLabel="Sending…"
         successHeading="Thanks, we've got it."
-        successText="If you included an email, we will reply as soon as we can."
-        privacyNote="Sent by email. Any address you add is used only to reply, and never shared."
+        successText="If you included your email address, we will reply as soon as we can."
+        privacyNote="Any address you add is used only to reply, and never shared."
       />
     </main>
   );

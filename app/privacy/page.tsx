@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = { title: "Privacy Policy" };
 
@@ -9,6 +10,9 @@ const link = "text-link underline underline-offset-2";
 export default function Privacy() {
   return (
     <main className="mx-auto w-full max-w-[38rem] px-6 pt-16 pb-20">
+      <Link href="/" className={`mb-8 inline-block ${link}`}>
+        Back
+      </Link>
       <h1 className="mb-1 text-[2rem] leading-tight font-semibold tracking-tight">
         Verses Privacy Policy
       </h1>

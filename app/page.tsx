@@ -17,7 +17,7 @@ export default function Home() {
         />
         <h1 className="mt-6 text-5xl font-semibold tracking-tight">Verses</h1>
         <p className="mt-4 text-xl text-white/70">
-          Read and listen to the Standard Works every day.
+          Read and listen to the Scriptures every day.
         </p>
         <p className="mt-3 text-xs font-medium text-white/30">
           Note: Verses is not affiliated with The Church of Jesus Christ of Latter-day Saints.
