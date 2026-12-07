@@ -1,10 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
+import { testflightUrl } from "@/lib/site-metadata";
 
 const link =
   "cursor-pointer text-link underline underline-offset-2 outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link";
-
-const testflightUrl = process.env.TESTFLIGHT_PUBLIC_URL;
 
 export default function Home() {
   return (
@@ -26,19 +25,15 @@ export default function Home() {
           Note: Verses is not affiliated with The Church of Jesus Christ of Latter-day Saints.
         </p>
         <nav aria-label="Site" className="mt-16 text-sm text-white/70">
-          {testflightUrl ? (
-            <>
-              <a
-                href={testflightUrl}
-                className={link}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Join TestFlight
-              </a>
-              {" · "}
-            </>
-          ) : null}
+          <a
+            href={testflightUrl}
+            className={link}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Join TestFlight
+          </a>
+          {" · "}
           <Link href="/privacy" className={link}>
             Privacy Policy
           </Link>
