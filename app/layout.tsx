@@ -2,13 +2,15 @@ import type { Metadata, Viewport } from "next";
 import "allo-font";
 import "./globals.css";
 import { cn } from "@/lib/utils";
+import { ogImage, siteDescription, siteUrl } from "@/lib/site-metadata";
 // import { Footer25 } from "@/components/footer25";
 // import { Navbar17 } from "@/components/navbar17";
 import { ThemeProvider } from "@/components/theme-provider";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: { default: "Verses | Daily Scripture Reading", template: "%s · Verses | Daily Scripture Reading" },
-  description: "A scripture reader.",
+  description: siteDescription,
   icons: {
     icon: [
       { url: "/images/favicons/favicon.ico", sizes: "any" },
@@ -16,6 +18,21 @@ export const metadata: Metadata = {
       { url: "/images/favicons/favicon-32x32.png", sizes: "32x32", type: "image/png" },
     ],
     apple: "/images/favicons/apple-touch-icon.png",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: siteUrl,
+    siteName: "Verses",
+    title: "Verses | Daily Scripture Reading",
+    description: siteDescription,
+    images: [ogImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Verses | Daily Scripture Reading",
+    description: siteDescription,
+    images: [ogImage.url],
   },
 };
 

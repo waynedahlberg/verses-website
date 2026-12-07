@@ -3,6 +3,8 @@ import Link from "next/link";
 
 const link = "text-link underline underline-offset-2";
 
+const testflightUrl = process.env.TESTFLIGHT_PUBLIC_URL;
+
 export default function Home() {
   return (
     <main className="flex min-h-full flex-1 flex-col bg-black text-white">
@@ -24,7 +26,7 @@ export default function Home() {
         </p>
         <p className="mt-16 text-sm text-white/70">
           <a
-            href="https://testflight.apple.com/join/tMuhWBDZ"
+            href={testflightUrl}
             className={link}
             target="_blank"
             rel="noreferrer"
