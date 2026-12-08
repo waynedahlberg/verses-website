@@ -31,7 +31,7 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Join TestFlight
+            Join iOS TestFlight
           </a>
           {" · "}
           <Link href="/privacy" className={link}>
